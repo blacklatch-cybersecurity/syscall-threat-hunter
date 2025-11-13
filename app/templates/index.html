@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blacklatch Syscall Threat Hunter</title>
+    <meta http-equiv="refresh" content="2">
+    <style>
+        body { background:black; color:#00ff66; font-family: monospace; padding:20px; }
+        .event { margin-bottom:15px; border:1px solid #00ff66; padding:10px; }
+    </style>
+</head>
+<body>
+    <h2>⚡ Blacklatch Syscall Threat Hunter — Live Syscalls</h2>
+    {% for e in events %}
+        <div class="event">{{ e }}</div>
+    {% endfor %}
+</body>
+</html>
